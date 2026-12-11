@@ -1,0 +1,3 @@
+"Got ImportError: cannot import name. Cause: files were empty or unsaved. Fix: re-pasted the code, saved with Ctrl+S, turned on Auto Save."
+"Got a 404 twice. Cause: I used a made-up model name instead of the provider's real model ID. Fix: listed available models with the API and copied the exact ID."
+"AI said order 1001 wasn't found even though it exists. First I blamed the AI and tightened the prompt, which didn't help. Then I looked at the fact sheet and saw the order number wasn't in it, so the AI couldn't confirm which order it was. Fix: added order_id to the facts. Lesson: when the AI is wrong, check what I gave it first."
